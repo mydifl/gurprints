@@ -1,0 +1,1483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GurPrints – Premium Printing Services in Jaipur | Custom Mugs, T-Shirts, Keychains & More</title>
+<meta name="description" content="GurPrints offers premium custom printing in Jaipur – mugs, t-shirts, keychains, ID cards, banners, wedding gifts & corporate gifting. Call +91 83868 28773.">
+<meta name="keywords" content="printing services in Jaipur, custom printing Jaipur, mug printing Jaipur, t-shirt printing Jaipur, corporate gifting Jaipur, wedding return gifts Jaipur">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="GurPrints – Premium Printing Services in Jaipur">
+<meta property="og:description" content="Custom prints for gifts, business, and events. WhatsApp us now!">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://gurprints.com">
+<link rel="canonical" href="https://gurprints.com">
+
+<!-- Schema Markup -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "GurPrints",
+  "image": "https://gurprints.com/og-image.jpg",
+  "telephone": "+918386828773",
+  "email": "gurprintsindia@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jawahar Enclave, Sector-2, In front of DIFL, Near Bank of India",
+    "addressLocality": "Jawahar Nagar, Jaipur",
+    "addressRegion": "Rajasthan",
+    "addressCountry": "IN"
+  },
+  "url": "https://gurprints.com",
+  "priceRange": "₹₹",
+  "servesCuisine": "Printing Services"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --gold: #C9A84C;
+  --gold-light: #E8C97A;
+  --gold-dim: rgba(201,168,76,0.15);
+  --black: #0A0A0A;
+  --charcoal: #111111;
+  --surface: #161616;
+  --surface2: #1E1E1E;
+  --border: rgba(201,168,76,0.2);
+  --text: #E8E0D0;
+  --text-muted: #8A8070;
+  --white: #FFFFFF;
+  --wa-green: #25D366;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  background: var(--black);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: var(--black); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+/* ─── UTILITY ─── */
+.gold { color: var(--gold); }
+.section-tag {
+  display: inline-block;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  border: 1px solid var(--border);
+  padding: 4px 14px;
+  margin-bottom: 1.2rem;
+}
+.section-heading {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.section-sub {
+  color: var(--text-muted);
+  font-size: 1rem;
+  max-width: 520px;
+}
+section { padding: 90px 0; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.text-center { text-align: center; }
+.text-center .section-sub { margin: 0 auto; }
+
+/* ─── GRAIN OVERLAY ─── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  opacity: 0.025;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* ─── NAV ─── */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 18px 0;
+  transition: background 0.4s, padding 0.4s;
+}
+nav.scrolled {
+  background: rgba(10,10,10,0.95);
+  backdrop-filter: blur(12px);
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: 0.05em;
+}
+.logo span { color: var(--gold); }
+.nav-links { display: flex; gap: 2rem; list-style: none; }
+.nav-links a {
+  font-size: 0.82rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--gold); }
+.nav-cta {
+  background: var(--gold);
+  color: var(--black) !important;
+  padding: 8px 20px;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em;
+  transition: background 0.2s !important;
+}
+.nav-cta:hover { background: var(--gold-light) !important; color: var(--black) !important; }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+.hamburger span { display: block; width: 24px; height: 1.5px; background: var(--text); transition: 0.3s; }
+
+/* ─── HERO ─── */
+#hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 50%, rgba(201,168,76,0.08) 0%, transparent 70%),
+    radial-gradient(ellipse 50% 80% at 10% 80%, rgba(201,168,76,0.05) 0%, transparent 60%),
+    linear-gradient(135deg, #0A0A0A 0%, #111111 100%);
+}
+.hero-pattern {
+  position: absolute;
+  inset: 0;
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 79px, rgba(201,168,76,0.04) 79px, rgba(201,168,76,0.04) 80px),
+    repeating-linear-gradient(90deg, transparent, transparent 79px, rgba(201,168,76,0.04) 79px, rgba(201,168,76,0.04) 80px);
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  padding-top: 100px;
+}
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 1.5rem;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.2s forwards;
+}
+.hero-eyebrow-line {
+  width: 40px; height: 1px; background: var(--gold);
+}
+.hero-eyebrow-text {
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+}
+.hero-title {
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  line-height: 1.05;
+  color: var(--white);
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.4s forwards;
+}
+.hero-title em {
+  font-style: italic;
+  color: var(--gold);
+}
+.hero-sub {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  margin-bottom: 2.5rem;
+  max-width: 480px;
+  font-weight: 300;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.6s forwards;
+}
+.hero-btns {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 0.8s forwards;
+}
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--wa-green);
+  color: #fff;
+  padding: 14px 30px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 40px rgba(37,211,102,0.3);
+}
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  color: var(--text);
+  padding: 14px 30px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s, transform 0.2s;
+}
+.btn-secondary:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  transform: translateY(-2px);
+}
+.hero-visual {
+  position: absolute;
+  right: -60px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 45%;
+  opacity: 0;
+  animation: fadeLeft 1s ease 0.5s forwards;
+}
+.hero-circle {
+  width: 480px; height: 480px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-circle::before {
+  content: '';
+  position: absolute;
+  inset: 20px;
+  border: 1px solid rgba(201,168,76,0.1);
+  border-radius: 50%;
+}
+.hero-circle-inner {
+  width: 300px; height: 300px;
+  background: var(--gold-dim);
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--gold);
+}
+.hero-stats {
+  display: flex;
+  gap: 2.5rem;
+  margin-top: 3rem;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 1s forwards;
+}
+.hero-stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+}
+.hero-stat-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 4px;
+}
+
+/* ─── MARQUEE / STRIP ─── */
+.marquee-section {
+  padding: 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  overflow: hidden;
+}
+.marquee-track {
+  display: flex;
+  animation: marquee 35s linear infinite;
+  white-space: nowrap;
+}
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 32px;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  cursor: pointer;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: color 0.2s;
+}
+.marquee-item:hover { color: var(--gold); }
+.marquee-dot { color: var(--gold); font-size: 1rem; }
+
+/* ─── PRODUCTS GRID ─── */
+#products { background: var(--charcoal); }
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5px;
+  margin-top: 3rem;
+  border: 1.5px solid var(--border);
+}
+.product-card {
+  background: var(--surface);
+  padding: 32px 28px;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+  transition: background 0.25s;
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid transparent;
+}
+.product-card::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 2px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.3s;
+}
+.product-card:hover { background: var(--surface2); border-color: var(--border); }
+.product-card:hover::after { transform: scaleX(1); }
+.product-icon {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+.product-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  color: var(--white);
+  margin-bottom: 0.4rem;
+}
+.product-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+.product-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+/* ─── GALLERY ─── */
+#gallery { background: var(--black); }
+.gallery-filters {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 2rem 0;
+}
+.filter-btn {
+  padding: 7px 18px;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: 0.2s;
+  font-family: 'DM Sans', sans-serif;
+}
+.filter-btn:hover, .filter-btn.active {
+  background: var(--gold);
+  color: var(--black);
+  border-color: var(--gold);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+.gallery-item {
+  aspect-ratio: 1;
+  background: var(--surface);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+.gallery-placeholder {
+  width: 100%; height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--surface);
+  transition: background 0.25s;
+}
+.gallery-item:hover .gallery-placeholder { background: var(--surface2); }
+.gallery-emoji { font-size: 2.5rem; }
+.gallery-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(201,168,76,0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+.gallery-overlay-icon { font-size: 1.5rem; color: #000; }
+
+/* ─── WHY US ─── */
+#why { background: var(--surface); }
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1px;
+  margin-top: 3rem;
+  border: 1px solid var(--border);
+}
+.why-card {
+  padding: 40px 32px;
+  background: var(--charcoal);
+  transition: background 0.25s;
+}
+.why-card:hover { background: var(--surface2); }
+.why-icon {
+  font-size: 2rem;
+  margin-bottom: 1.2rem;
+}
+.why-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.why-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* ─── REVIEWS ─── */
+#reviews { background: var(--black); }
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5px;
+  margin-top: 3rem;
+}
+.review-card {
+  background: var(--surface);
+  padding: 32px 28px;
+  border: 1px solid transparent;
+  transition: border-color 0.25s;
+}
+.review-card:hover { border-color: var(--border); }
+.stars { color: var(--gold); font-size: 1rem; letter-spacing: 2px; margin-bottom: 1rem; }
+.review-text {
+  font-size: 0.92rem;
+  color: var(--text);
+  line-height: 1.75;
+  margin-bottom: 1.2rem;
+  font-style: italic;
+}
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.review-avatar {
+  width: 40px; height: 40px;
+  background: var(--gold-dim);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  color: var(--gold);
+}
+.review-name {
+  font-size: 0.88rem;
+  color: var(--white);
+  font-weight: 500;
+}
+.review-type {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* ─── OFFERS ─── */
+#offers { background: var(--surface); }
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+.offer-card {
+  background: var(--charcoal);
+  border: 1px solid var(--border);
+  padding: 32px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.25s;
+}
+.offer-card:hover { transform: translateY(-4px); }
+.offer-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--gold-light));
+}
+.offer-badge {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--black);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  margin-bottom: 1rem;
+}
+.offer-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.offer-desc { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.2rem; }
+.offer-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--gold);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: gap 0.2s;
+}
+.offer-cta:hover { gap: 10px; }
+
+/* ─── INSTAGRAM ─── */
+#instagram { background: var(--black); }
+.insta-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2px;
+  margin-top: 2.5rem;
+}
+.insta-item {
+  aspect-ratio: 1;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s;
+  text-decoration: none;
+}
+.insta-item:hover { transform: scale(1.02); z-index: 2; }
+.insta-emoji { font-size: 2rem; }
+.insta-hover {
+  position: absolute;
+  inset: 0;
+  background: rgba(201,168,76,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s;
+  font-size: 1.5rem;
+}
+.insta-item:hover .insta-hover { opacity: 1; }
+
+/* ─── CONTACT ─── */
+#contact { background: var(--surface); }
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  margin-top: 3rem;
+  align-items: start;
+}
+.contact-info { }
+.contact-item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 2rem;
+  align-items: flex-start;
+}
+.contact-icon {
+  font-size: 1.2rem;
+  color: var(--gold);
+  margin-top: 2px;
+  flex-shrink: 0;
+  width: 28px;
+}
+.contact-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+.contact-value {
+  font-size: 0.95rem;
+  color: var(--text);
+}
+.contact-value a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.contact-value a:hover { color: var(--gold); }
+.map-placeholder {
+  background: var(--charcoal);
+  border: 1px solid var(--border);
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+.contact-btns { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 2rem; }
+
+/* ─── PAYMENT ─── */
+#payment { background: var(--charcoal); }
+.payment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 2rem;
+  margin-top: 2.5rem;
+}
+.payment-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 32px;
+  text-align: center;
+}
+.qr-placeholder {
+  width: 140px; height: 140px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  margin: 0 auto 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.payment-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  color: var(--white);
+  margin-bottom: 0.8rem;
+}
+.payment-detail {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 2;
+}
+.payment-detail strong { color: var(--text); }
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--black);
+  border-top: 1px solid var(--border);
+  padding: 48px 0 24px;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+.footer-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.footer-logo span { color: var(--gold); }
+.footer-tagline { font-size: 0.82rem; color: var(--text-muted); }
+.footer-links { display: flex; flex-direction: column; gap: 0.5rem; }
+.footer-links a {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer-links a:hover { color: var(--gold); }
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-copy { font-size: 0.78rem; color: var(--text-muted); }
+
+/* ─── FLOATING WA ─── */
+.wa-float {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 999;
+  background: var(--wa-green);
+  color: #fff;
+  width: 58px; height: 58px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  text-decoration: none;
+  box-shadow: 0 4px 24px rgba(37,211,102,0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+  animation: pulse 2.5s infinite;
+}
+.wa-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 32px rgba(37,211,102,0.6);
+}
+.wa-tooltip {
+  position: absolute;
+  right: 70px;
+  background: var(--surface2);
+  color: var(--text);
+  font-size: 0.8rem;
+  padding: 8px 14px;
+  white-space: nowrap;
+  border: 1px solid var(--border);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+.wa-float:hover .wa-tooltip { opacity: 1; }
+
+/* ─── LIGHTBOX ─── */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.92);
+  z-index: 2000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(8px);
+}
+.lightbox.open { display: flex; }
+.lightbox-inner {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 40px;
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+}
+.lightbox-close {
+  position: absolute;
+  top: 16px; right: 16px;
+  background: none; border: none;
+  color: var(--text-muted);
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.lightbox-close:hover { color: var(--gold); }
+.lightbox-emoji { font-size: 3rem; margin-bottom: 1rem; }
+.lightbox-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.lightbox-desc { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; }
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeLeft {
+  from { opacity: 0; transform: translate(40px, -50%); }
+  to { opacity: 1; transform: translate(0, -50%); }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 4px 24px rgba(37,211,102,0.4); }
+  50% { box-shadow: 0 4px 36px rgba(37,211,102,0.7); }
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 900px) {
+  .hero-visual { display: none; }
+  .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+  .insta-grid { grid-template-columns: repeat(3, 1fr); }
+  .contact-grid { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+}
+@media (max-width: 600px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .insta-grid { grid-template-columns: repeat(3, 1fr); }
+  .hero-stats { flex-direction: column; gap: 1.2rem; }
+  section { padding: 60px 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- ─── FLOATING WHATSAPP ─── -->
+<a href="https://wa.me/918386828773?text=Hi%2C%20I%20want%20to%20know%20more%20about%20your%20printing%20services." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp GurPrints">
+  <span class="wa-tooltip">Chat with us!</span>
+  💬
+</a>
+
+<!-- ─── LIGHTBOX ─── -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <div class="lightbox-emoji" id="lb-emoji">🖼️</div>
+    <h3 class="lightbox-title" id="lb-title">Product Name</h3>
+    <p class="lightbox-desc" id="lb-desc">Custom description here.</p>
+    <a id="lb-wa" href="#" target="_blank" rel="noopener" class="btn-primary" style="justify-content:center;display:flex;">
+      💬 Enquire on WhatsApp
+    </a>
+  </div>
+</div>
+
+<!-- ─── NAV ─── -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="logo">Gur<span>Prints</span></a>
+    <ul class="nav-links">
+      <li><a href="#products">Products</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://wa.me/918386828773?text=Hi%2C%20I%20want%20to%20place%20an%20order." class="nav-cta" target="_blank">Order Now</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ─── HERO ─── -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-line"></div>
+      <span class="hero-eyebrow-text">Jaipur's Premier Print Studio</span>
+    </div>
+    <h1 class="hero-title">
+      Premium <em>Printing</em><br>Solutions in Jaipur
+    </h1>
+    <p class="hero-sub">Custom prints for gifts, business events, weddings & corporate gifting — crafted with precision.</p>
+    <div class="hero-btns">
+      <a href="https://wa.me/918386828773?text=Hi%2C%20I%20want%20to%20know%20more%20about%20your%20printing%20services." class="btn-primary" target="_blank" rel="noopener">
+        💬 Chat on WhatsApp
+      </a>
+      <a href="tel:+918386828773" class="btn-secondary">
+        📞 Call Now
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num">5000+</div>
+        <div class="hero-stat-label">Orders Delivered</div>
+      </div>
+      <div style="width:1px;background:var(--border);flex-shrink:0;"></div>
+      <div>
+        <div class="hero-stat-num">200+</div>
+        <div class="hero-stat-label">Happy Clients</div>
+      </div>
+      <div style="width:1px;background:var(--border);flex-shrink:0;"></div>
+      <div>
+        <div class="hero-stat-num">4+ yrs</div>
+        <div class="hero-stat-label">In Business</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-circle">
+      <div class="hero-circle-inner">GP</div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── MARQUEE ─── -->
+<div class="marquee-section">
+  <div class="marquee-track" id="marquee">
+    <!-- Items duplicated in JS -->
+  </div>
+</div>
+
+<!-- ─── PRODUCTS ─── -->
+<section id="products">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">What We Print</span>
+      <h2 class="section-heading">Our Product Range</h2>
+      <p class="section-sub">Click any product to send an instant WhatsApp enquiry.</p>
+    </div>
+    <div class="products-grid reveal" id="products-grid"></div>
+  </div>
+</section>
+
+<!-- ─── GALLERY ─── -->
+<section id="gallery">
+  <div class="container">
+    <div class="reveal text-center">
+      <span class="section-tag">Our Work</span>
+      <h2 class="section-heading">Product Gallery</h2>
+      <p class="section-sub">A glimpse of what we create — every item made with care.</p>
+    </div>
+    <div class="gallery-filters reveal" id="gallery-filters"></div>
+    <div class="gallery-grid reveal" id="gallery-grid"></div>
+  </div>
+</section>
+
+<!-- ─── WHY US ─── -->
+<section id="why">
+  <div class="container">
+    <div class="reveal text-center">
+      <span class="section-tag">Why GurPrints</span>
+      <h2 class="section-heading">Built on Trust & Quality</h2>
+      <p class="section-sub">We don't just print — we deliver an experience worth remembering.</p>
+    </div>
+    <div class="why-grid reveal" id="why-grid"></div>
+  </div>
+</section>
+
+<!-- ─── REVIEWS ─── -->
+<section id="reviews">
+  <div class="container">
+    <div class="reveal text-center">
+      <span class="section-tag">Testimonials</span>
+      <h2 class="section-heading">What Our Clients Say</h2>
+    </div>
+    <div class="reviews-grid reveal" id="reviews-grid"></div>
+  </div>
+</section>
+
+<!-- ─── OFFERS ─── -->
+<section id="offers">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Current Deals</span>
+      <h2 class="section-heading">Offers & Promotions</h2>
+      <p class="section-sub">Limited-time deals on bulk and custom orders.</p>
+    </div>
+    <div class="offers-grid reveal" id="offers-grid"></div>
+  </div>
+</section>
+
+<!-- ─── INSTAGRAM ─── -->
+<section id="instagram">
+  <div class="container">
+    <div class="reveal text-center">
+      <span class="section-tag">Follow Along</span>
+      <h2 class="section-heading">@gurprintsindia</h2>
+      <p class="section-sub">See our latest creations on Instagram.</p>
+    </div>
+    <div class="insta-grid reveal" id="insta-grid"></div>
+    <div style="text-align:center;margin-top:2rem;">
+      <a href="https://instagram.com/gurprintsindia" class="btn-secondary" target="_blank" rel="noopener">View Instagram →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── CONTACT ─── -->
+<section id="contact">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Find Us</span>
+      <h2 class="section-heading">Get In Touch</h2>
+      <p class="section-sub">We're based in Jawahar Nagar, Jaipur. Visit, call, or WhatsApp us anytime.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Address</div>
+            <div class="contact-value">Jawahar Enclave, Sector-2, In front of DIFL,<br>Near Bank of India, Jawahar Nagar, Jaipur, Rajasthan</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Phone / WhatsApp</div>
+            <div class="contact-value"><a href="tel:+918386828773">+91 83868 28773</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value"><a href="mailto:gurprintsindia@gmail.com">gurprintsindia@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <div class="contact-label">Working Hours</div>
+            <div class="contact-value">Mon–Sat: 9:00 AM – 8:00 PM<br>Sunday: 10:00 AM – 6:00 PM</div>
+          </div>
+        </div>
+        <div class="contact-btns">
+          <a href="https://wa.me/918386828773?text=Hi%2C%20I%20want%20to%20enquire%20about%20printing%20services." class="btn-primary" target="_blank">💬 WhatsApp Now</a>
+          <a href="tel:+918386828773" class="btn-secondary">📞 Call Us</a>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="map-placeholder">
+          <div style="font-size:2.5rem;">🗺️</div>
+          <p style="font-size:0.85rem;color:var(--text-muted);text-align:center;max-width:220px;">Jawahar Enclave, Jawahar Nagar, Jaipur<br><span style="color:var(--gold);font-size:0.75rem;">Replace with Google Maps embed</span></p>
+          <a href="https://maps.google.com/?q=Jawahar+Enclave+Sector+2+Jawahar+Nagar+Jaipur" class="btn-secondary" target="_blank" rel="noopener" style="margin-top:1rem;">Open in Maps →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── PAYMENT ─── -->
+<section id="payment">
+  <div class="container">
+    <div class="reveal text-center">
+      <span class="section-tag">Easy Payments</span>
+      <h2 class="section-heading">Payment Options</h2>
+      <p class="section-sub">We accept UPI, bank transfer & cash. Pay conveniently, your way.</p>
+    </div>
+    <div class="payment-grid reveal">
+      <div class="payment-card">
+        <div class="qr-placeholder">QR Code<br>Placeholder</div>
+        <div class="payment-title">UPI Payment</div>
+        <div class="payment-detail">
+          UPI ID: <strong>gurprintsindia@upi</strong><br>
+          Scan QR or pay directly<br>via any UPI app
+        </div>
+      </div>
+      <div class="payment-card">
+        <div class="qr-placeholder" style="font-size:2rem;background:none;">🏦</div>
+        <div class="payment-title">Bank Transfer</div>
+        <div class="payment-detail">
+          Account: <strong>XXXXXXXXXX</strong><br>
+          IFSC: <strong>XXXXXXXXXX</strong><br>
+          Bank: <strong>Bank of India</strong>
+        </div>
+      </div>
+      <div class="payment-card">
+        <div class="qr-placeholder" style="font-size:2rem;background:none;">💵</div>
+        <div class="payment-title">Cash on Delivery</div>
+        <div class="payment-detail">
+          Available for<br><strong>Jaipur city orders</strong><br>
+          Contact us to confirm
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ─── -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo">Gur<span>Prints</span></div>
+        <div class="footer-tagline">Premium Custom Printing · Jaipur, India</div>
+        <div style="margin-top:1rem;display:flex;gap:12px;">
+          <a href="https://wa.me/918386828773" target="_blank" style="color:var(--text-muted);font-size:1.2rem;transition:color 0.2s;" title="WhatsApp">💬</a>
+          <a href="https://instagram.com/gurprintsindia" target="_blank" style="color:var(--text-muted);font-size:1.2rem;transition:color 0.2s;" title="Instagram">📸</a>
+          <a href="mailto:gurprintsindia@gmail.com" style="color:var(--text-muted);font-size:1.2rem;transition:color 0.2s;" title="Email">✉️</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Quick Links</div>
+        <div class="footer-links">
+          <a href="#products">Products</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#why">Why Choose Us</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#offers">Offers</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Services</div>
+        <div class="footer-links">
+          <a href="#products">Mug Printing</a>
+          <a href="#products">T-Shirt Printing</a>
+          <a href="#products">Keychain Printing</a>
+          <a href="#products">Corporate Gifts</a>
+          <a href="#products">Wedding Gifts</a>
+          <a href="#products">Visiting Cards</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;">Contact</div>
+        <div class="footer-links">
+          <a href="tel:+918386828773">+91 83868 28773</a>
+          <a href="mailto:gurprintsindia@gmail.com">gurprintsindia@gmail.com</a>
+          <span style="font-size:0.82rem;color:var(--text-muted);">Jawahar Nagar, Jaipur</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2024 GurPrints · Gurjeet Nirala · All rights reserved.</div>
+      <div style="display:flex;gap:1.5rem;">
+        <a href="#" style="font-size:0.78rem;color:var(--text-muted);text-decoration:none;">Privacy Policy</a>
+        <a href="#" style="font-size:0.78rem;color:var(--text-muted);text-decoration:none;">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ─── DATA ───
+const products = [
+  { icon:'🔑', name:'Keychain Printing', desc:'Personalized photo & name keychains for gifts and events.' },
+  { icon:'☕', name:'Mug Printing', desc:'Custom mugs with photos, names, or messages. Perfect for gifting.' },
+  { icon:'👕', name:'T-Shirt Printing', desc:'Full-color DTF & screen-printed t-shirts for any occasion.' },
+  { icon:'🖼️', name:'Photo Frames', desc:'Beautiful family portrait frames — collage and single photo options.' },
+  { icon:'🧲', name:'Fridge Magnets', desc:'Custom fridge magnets for weddings, events, and promotions.' },
+  { icon:'🎖️', name:'Badges & Buttons', desc:'School, political, and event badges — bulk orders welcome.' },
+  { icon:'🪪', name:'ID Cards & Name IDs', desc:'Professional ID cards for schools, offices, and events.' },
+  { icon:'🪧', name:'Desk Name Plates', desc:'Elegant acrylic and metal desk name plates for professionals.' },
+  { icon:'🖨️', name:'Laser Printing', desc:'High-precision laser printing for documents, certificates & more.' },
+  { icon:'💍', name:'Wedding Return Gifts', desc:'Customized return gifts for weddings — a Jaipur specialty.' },
+  { icon:'🎁', name:'Corporate Gifting', desc:'Branded gifts for employee recognition and client appreciation.' },
+  { icon:'🏷️', name:'Sticker Printing', desc:'Waterproof vinyl stickers, labels, and product branding.' },
+  { icon:'💼', name:'Visiting Cards', desc:'Premium matte/glossy visiting cards, UV, foil options available.' },
+  { icon:'📣', name:'Flex & Banner Printing', desc:'Large format banners, flex boards, and outdoor signage.' },
+  { icon:'📓', name:'Customized Notebooks', desc:'Branded notebooks for corporate events and retail gifting.' },
+  { icon:'🔲', name:'Acrylic Name Plates', desc:'Modern LED and frosted acrylic name plates for homes & offices.' },
+  { icon:'🖼️', name:'Photo Collages', desc:'Multi-frame collages — memories beautifully arranged.' },
+  { icon:'📸', name:'Canvas Prints', desc:'Large format canvas photo prints for home and office decor.' },
+];
+
+const galleryItems = [
+  { emoji:'☕', label:'Mug', cat:'mugs' },
+  { emoji:'👕', label:'T-Shirt', cat:'apparel' },
+  { emoji:'🔑', label:'Keychain', cat:'gifts' },
+  { emoji:'🖼️', label:'Frame', cat:'gifts' },
+  { emoji:'🧲', label:'Magnet', cat:'gifts' },
+  { emoji:'🪪', label:'ID Card', cat:'corporate' },
+  { emoji:'🎖️', label:'Badge', cat:'corporate' },
+  { emoji:'💼', label:'Biz Card', cat:'corporate' },
+  { emoji:'📣', label:'Banner', cat:'banners' },
+  { emoji:'🏷️', label:'Sticker', cat:'banners' },
+  { emoji:'📓', label:'Notebook', cat:'corporate' },
+  { emoji:'🔲', label:'Acrylic', cat:'corporate' },
+  { emoji:'💍', label:'Wed Gift', cat:'gifts' },
+  { emoji:'🎁', label:'Corp Gift', cat:'gifts' },
+  { emoji:'📸', label:'Canvas', cat:'gifts' },
+  { emoji:'☕', label:'Mug Set', cat:'mugs' },
+  { emoji:'👕', label:'Hoodie', cat:'apparel' },
+  { emoji:'🔑', label:'Bulk Keys', cat:'gifts' },
+  { emoji:'🖨️', label:'Laser', cat:'corporate' },
+  { emoji:'🧲', label:'Bulk Mag', cat:'gifts' },
+  { emoji:'📣', label:'Flex', cat:'banners' },
+  { emoji:'🖼️', label:'Collage', cat:'gifts' },
+  { emoji:'🪧', label:'Nameplate', cat:'corporate' },
+  { emoji:'🏷️', label:'Labels', cat:'banners' },
+];
+
+const whyUs = [
+  { icon:'⚡', title:'Fast Turnaround', desc:'Most orders ready in 24–48 hours. Bulk orders on schedule, always.' },
+  { icon:'🎨', title:'Custom Designs', desc:'Our in-house design team crafts everything from scratch — no templates.' },
+  { icon:'💰', title:'Affordable Pricing', desc:'Premium quality at competitive prices. Better value guaranteed.' },
+  { icon:'📦', title:'Bulk Orders', desc:'Special pricing for bulk and wholesale orders. Perfect for events & corporates.' },
+  { icon:'📍', title:'Local Jaipur Service', desc:'Serving Jaipur businesses and residents with pride since 2020.' },
+  { icon:'✅', title:'Quality Assurance', desc:'Every item reviewed before delivery. 100% satisfaction or we redo it.' },
+];
+
+const reviews = [
+  { name:'Priya Sharma', type:'Wedding Client', text:'Got our wedding return gifts done here — absolutely stunning mugs and keychains. Everyone loved them! Delivery was on time and packaging was premium.', avatar:'P' },
+  { name:'Rahul Gupta', type:'Corporate Client', text:'Ordered 500 ID cards and visiting cards for our startup. The quality blew us away. Will definitely be our go-to print vendor in Jaipur.', avatar:'R' },
+  { name:'Anita Meena', type:'School Principal', text:'We get our school badges and ID cards made here every year. Very professional team and always accurate with bulk quantities.', avatar:'A' },
+  { name:'Vikas Joshi', type:'Event Organizer', text:'Had banners and flex boards made for a political event last month. Quick delivery and sharp print quality. Highly recommended.', avatar:'V' },
+  { name:'Sonal Agarwal', type:'Individual Customer', text:'The personalized mug I ordered for my boyfriend\'s birthday turned out so beautiful. He absolutely loved it. Will order again for sure!', avatar:'S' },
+  { name:'Deepak Rathore', type:'Retail Business', text:'Getting stickers and product labels printed from GurPrints. Sharp, waterproof, and the colours are vibrant. Best in Jaipur for sure.', avatar:'D' },
+  { name:'Kavya Singh', type:'Gifting Client', text:'Ordered a photo frame collage as an anniversary gift. The printing was crystal clear and the frame quality was excellent. Very happy!', avatar:'K' },
+  { name:'Amit Chaudhary', type:'Corporate HR', text:'Brilliant service for corporate gifting. The customized notebooks and mugs we ordered for Diwali were a huge hit with our team.', avatar:'A' },
+];
+
+const offers = [
+  { badge:'Limited Time', title:'10% Off Bulk Orders', desc:'Get 10% discount on any order above 50 units. Perfect for events, weddings, and corporates.', cta:'Claim Offer', wa:'Bulk+Order+Offer' },
+  { badge:'New Customer', title:'Free Design on 1st Order', desc:'First-time customers get complimentary design service with their first order of any product.', cta:'Get This Deal', wa:'Free+Design+Offer' },
+  { badge:'Wedding Season', title:'Return Gift Packages', desc:'Curated wedding return gift sets starting at ₹49/piece. Minimum order of 100 units.', cta:'Enquire Now', wa:'Wedding+Return+Gift+Package' },
+  { badge:'Corporate', title:'Employee ID Cards ₹15/pc', desc:'Bulk ID cards with lanyards starting at just ₹15 per card. Min 50 cards.', cta:'Get Quote', wa:'ID+Card+Bulk+Quote' },
+];
+
+// ─── BUILD MARQUEE ───
+const marqueeItems = products.map(p => p.name);
+const marquee = document.getElementById('marquee');
+const allItems = [...marqueeItems, ...marqueeItems];
+marquee.innerHTML = allItems.map(item =>
+  `<a href="https://wa.me/918386828773?text=Hi%2C%20I%20am%20interested%20in%20${encodeURIComponent(item)}." class="marquee-item" target="_blank">
+    <span class="marquee-dot">◆</span> ${item}
+  </a>`
+).join('');
+
+// ─── BUILD PRODUCTS ───
+document.getElementById('products-grid').innerHTML = products.map(p =>
+  `<a href="https://wa.me/918386828773?text=Hi%2C%20I%20am%20interested%20in%20${encodeURIComponent(p.name)}." class="product-card" target="_blank" rel="noopener">
+    <span class="product-icon">${p.icon}</span>
+    <div class="product-name">${p.name}</div>
+    <div class="product-desc">${p.desc}</div>
+    <div class="product-cta">Enquire Now →</div>
+  </a>`
+).join('');
+
+// ─── BUILD GALLERY FILTERS ───
+const cats = ['All', 'Mugs', 'Apparel', 'Gifts', 'Corporate', 'Banners'];
+document.getElementById('gallery-filters').innerHTML = cats.map((c,i) =>
+  `<button class="filter-btn ${i===0?'active':''}" data-cat="${c.toLowerCase()}">${c}</button>`
+).join('');
+
+function buildGallery(cat) {
+  const items = cat === 'all' ? galleryItems : galleryItems.filter(g => g.cat === cat);
+  document.getElementById('gallery-grid').innerHTML = items.map(g =>
+    `<div class="gallery-item" onclick="openLightbox('${g.emoji}','${g.label}','Custom ${g.label} printing — premium quality, fast delivery.','${g.label}')">
+      <div class="gallery-placeholder">
+        <span class="gallery-emoji">${g.emoji}</span>
+        <span class="gallery-label">${g.label}</span>
+      </div>
+      <div class="gallery-overlay"><span class="gallery-overlay-icon">🔍</span></div>
+    </div>`
+  ).join('');
+}
+buildGallery('all');
+
+document.getElementById('gallery-filters').addEventListener('click', e => {
+  if (!e.target.classList.contains('filter-btn')) return;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  e.target.classList.add('active');
+  buildGallery(e.target.dataset.cat);
+});
+
+// ─── BUILD WHY ───
+document.getElementById('why-grid').innerHTML = whyUs.map(w =>
+  `<div class="why-card">
+    <div class="why-icon">${w.icon}</div>
+    <div class="why-title">${w.title}</div>
+    <div class="why-desc">${w.desc}</div>
+  </div>`
+).join('');
+
+// ─── BUILD REVIEWS ───
+document.getElementById('reviews-grid').innerHTML = reviews.map(r =>
+  `<div class="review-card">
+    <div class="stars">★★★★★</div>
+    <div class="review-text">"${r.text}"</div>
+    <div class="review-author">
+      <div class="review-avatar">${r.avatar}</div>
+      <div>
+        <div class="review-name">${r.name}</div>
+        <div class="review-type">${r.type}</div>
+      </div>
+    </div>
+  </div>`
+).join('');
+
+// ─── BUILD OFFERS ───
+document.getElementById('offers-grid').innerHTML = offers.map(o =>
+  `<div class="offer-card">
+    <div class="offer-badge">${o.badge}</div>
+    <div class="offer-title">${o.title}</div>
+    <div class="offer-desc">${o.desc}</div>
+    <a href="https://wa.me/918386828773?text=Hi%2C%20I%20am%20interested%20in%20your%20${encodeURIComponent(o.title)}." class="offer-cta" target="_blank" rel="noopener">
+      ${o.cta} →
+    </a>
+  </div>`
+).join('');
+
+// ─── BUILD INSTAGRAM ───
+const instaEmojis = ['☕','👕','🔑','🖼️','🧲','🎖️','💍','🎁','🏷️','📣','📓','🔲'];
+document.getElementById('insta-grid').innerHTML = instaEmojis.map(e =>
+  `<a href="https://instagram.com/gurprintsindia" class="insta-item" target="_blank" rel="noopener">
+    <span class="insta-emoji">${e}</span>
+    <div class="insta-hover">📸</div>
+  </a>`
+).join('');
+
+// ─── LIGHTBOX ───
+function openLightbox(emoji, title, desc, product) {
+  document.getElementById('lb-emoji').textContent = emoji;
+  document.getElementById('lb-title').textContent = title;
+  document.getElementById('lb-desc').textContent = desc;
+  document.getElementById('lb-wa').href = `https://wa.me/918386828773?text=Hi%2C%20I%20am%20interested%20in%20${encodeURIComponent(product)}.`;
+  document.getElementById('lightbox').classList.add('open');
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+}
+document.getElementById('lightbox').addEventListener('click', e => {
+  if (e.target === e.currentTarget) closeLightbox();
+});
+
+// ─── NAV SCROLL ───
+window.addEventListener('scroll', () => {
+  const nav = document.getElementById('navbar');
+  if (window.scrollY > 60) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+});
+
+// ─── REVEAL ON SCROLL ───
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('visible'); }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// ─── HAMBURGER ───
+function toggleMenu() {
+  const links = document.querySelector('.nav-links');
+  if (!links) return;
+  const isOpen = links.style.display === 'flex';
+  links.style.display = isOpen ? 'none' : 'flex';
+  if (!isOpen) {
+    links.style.flexDirection = 'column';
+    links.style.position = 'absolute';
+    links.style.top = '60px';
+    links.style.left = '0';
+    links.style.right = '0';
+    links.style.background = 'var(--charcoal)';
+    links.style.padding = '1.5rem 24px';
+    links.style.borderBottom = '1px solid var(--border)';
+    links.style.zIndex = '999';
+  }
+}
+</script>
+
+<!-- Tawk.to Live Chat (replace with your property ID) -->
+<!--
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/YOUR_PROPERTY_ID/default';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+-->
+
+</body>
+</html>
